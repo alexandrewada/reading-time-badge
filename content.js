@@ -1,0 +1,1 @@
+(function(){const words=(document.body.innerText||'').split(/\s+/).length; const min=Math.max(1,Math.round(words/200)); const b=document.createElement('div'); b.textContent=min+' min read'; b.style.cssText='position:fixed;bottom:8px;right:8px;background:#111;color:#fff;padding:6px 8px;z-index:99999;border-radius:6px'; document.documentElement.appendChild(b);})();

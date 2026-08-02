@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "reading-time-badge",
+  "version": "1.0.0",
+  "description": "Inject estimated reading time badge",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "reading-time-badge"
+  }
+}
